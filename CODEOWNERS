@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @Cryptoizz
+/src/backend/database.py      @Cryptoizz
+/src/backend/routers/auth.py  @Cryptoizz
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @Cryptoizz
